@@ -1,0 +1,50 @@
+{
+  "name": "@taurien/fittext",
+  "version": "1.0.1",
+  "description": "Vanilla TypeScript port of FitText - makes font sizes flexible",
+  "main": "dist/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm",
+    "build:cjs": "tsc",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Taurien/fittext.git"
+  },
+  "keywords": [
+    "fittext",
+    "responsive",
+    "typography",
+    "font-size",
+    "resize",
+    "typescript"
+  ],
+  "author": "Taurien",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Taurien/fittext/issues"
+  },
+  "homepage": "https://github.com/Taurien/fittext#readme",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
